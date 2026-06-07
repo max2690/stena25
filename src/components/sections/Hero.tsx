@@ -3,11 +3,10 @@
 import { Check, MessageCircle } from "lucide-react";
 import { motion } from "framer-motion";
 import { SITE } from "@/lib/constants";
-import { MEDIA_PATHS } from "@/lib/images";
 import { slideFromLeft, slideFromRight } from "@/lib/motion";
 import { reachGoal } from "@/lib/metrika";
 import { Button } from "@/components/ui/Button";
-import { MediaImage } from "@/components/ui/MediaImage";
+import { HeroMedia } from "@/components/ui/HeroMedia";
 
 const perks = [
   "Работаем по маякам",
@@ -91,15 +90,7 @@ export function Hero() {
           className="relative order-1 aspect-[16/10] w-full overflow-hidden sm:aspect-[4/3] lg:order-2 lg:aspect-square"
         >
           <div className="absolute -inset-2 rounded-2xl bg-accent/10 blur-2xl sm:-inset-4" />
-          <MediaImage
-            src={MEDIA_PATHS.hero}
-            alt="Штукатурная станция для механизированной штукатурки стен"
-            placeholderVariant="hero"
-            placeholderLabel="01-hero / station-rabota.jpg"
-            imageClassName="rounded-xl object-cover ring-1 ring-white/10 sm:rounded-2xl"
-            priority
-            sizes="100vw"
-          />
+          <HeroMedia />
         </motion.div>
       </div>
     </section>

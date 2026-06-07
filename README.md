@@ -57,7 +57,7 @@ npm start
 
 | Папка | Файл(ы) |
 |-------|---------|
-| `01-hero/` | `station-rabota.jpg` |
+| `01-hero/` | `hero-video.mp4`, `station-rabota.jpg` (видео + постер) |
 | `02-advantages/` | `gotovyj-obekt.jpg` |
 | `03-gallery/` | `01-kvartira-nahodka.jpg` … `05-bolshoj-kamen.jpg` (5 кейсов) |
 | `04-before-after/` | `do-steny.jpg`, `posle-steny.jpg` |

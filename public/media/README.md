@@ -4,7 +4,7 @@
 
 | Папка | Файлы | Блок на сайте |
 |-------|--------|----------------|
-| `01-hero/` | `station-rabota.jpg` | Первый экран (Hero) |
+| `01-hero/` | `hero-video.mp4`, `station-rabota.jpg` | Hero: видео + постер |
 | `02-advantages/` | `gotovyj-obekt.jpg` | Почему выбирают STENA25 |
 | `03-gallery/` | `01-…` … `05-….jpg` (5 кейсов) | Наши работы |
 | `04-before-after/` | `do-steny.jpg`, `posle-steny.jpg` | Ваши стены через 5 дней |

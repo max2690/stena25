@@ -5,6 +5,11 @@
 const BASE = "/media";
 
 export const MEDIA_PATHS = {
+  /** Постер и fallback, если видео недоступно */
+  heroPoster: `${BASE}/01-hero/station-rabota.jpg`,
+  /** Основное видео в Hero — положите hero-video.mp4 */
+  heroVideo: `${BASE}/01-hero/hero-video.mp4`,
+  /** @deprecated используйте heroPoster */
   hero: `${BASE}/01-hero/station-rabota.jpg`,
   advantages: `${BASE}/02-advantages/gotovyj-obekt.jpg`,
   beforeAfter: {
